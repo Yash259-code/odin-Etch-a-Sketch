@@ -1,0 +1,27 @@
+.heading{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-bottom: 2px;
+    padding-top: 2px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    height : 84vh;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    flex : 1;
+}
+
+.box{
+    border: 1px solid black;
+    flex : 1;
+    box-sizing: border-box;
+}
